@@ -13,8 +13,8 @@ static void Main(string[] args)
 
     asyncSocket.StartListening("127.0.0.1", 1733);
 }
-`
-`
+
+
 private static void AsyncSocket_OnSinalizaDesconexao(object sender, DisconnectionEventArgs e)
 {
             Console.WriteLine($"Client {e.SessionID} has disconnected");
