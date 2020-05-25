@@ -4,14 +4,13 @@
 ## Usage
 ***
 
-`
 static void Main(string[] args)
 {
     AsyncSocket asyncSocket = new AsyncSocket(numTentativas: 2);
     asyncSocket.OnDataArrival += AsyncSocket_OnPrecisaTratarDados;
     asyncSocket.OnDisconnect += AsyncSocket_OnSinalizaDesconexao;
 
-    asyncSocket.StartListening("127.0.0.1", 1733);
+    asyncSocket.StartListening(\"127.0.0.1\", 1733);
 }
 
 
@@ -40,4 +39,3 @@ private static void AsyncSocket_OnSinalizaDesconexao(object sender, Disconnectio
                 sessions.Add(e.Session);
 
         }
-`
