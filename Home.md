@@ -9,6 +9,7 @@
         asyncSocket.OnDataArrival += AsyncSocket_OnPrecisaTratarDados;
         asyncSocket.OnDisconnect += AsyncSocket_OnSinalizaDesconexao;
         asyncSocket.StartListening("127.0.0.1", 1733);
+        //CODE ----
     }
     private static void AsyncSocket_OnSinalizaDesconexao(object sender, DisconnectionEventArgs e)
     {
